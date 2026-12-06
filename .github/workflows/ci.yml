@@ -1,0 +1,24 @@
+```yaml
+name: HTML Website CI 
+on: 
+  push:
+    branches: 
+      - main
+  pull_request:
+    branches: 
+      - main
+jobs:
+  check-html:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+      
+      - name: check HTML files
+        run: |
+        test -f index.html || (echo "index.html file is missing!" && exit 1)
+        echo "index.html file exists."
+
+      - name: check HTML files
+        run: "CI workflow is running successfully."
+```
