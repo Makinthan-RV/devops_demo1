@@ -1,4 +1,4 @@
-```yaml
+
 name: HTML Website CI 
 on: 
   push:
@@ -11,14 +11,13 @@ jobs:
   check-html:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout code
+      - name: Checkout repository
         uses: actions/checkout@v3
       
       - name: check HTML files
-        run: 
+        run: |
           test -f index.html 
           echo "Success: index.html file exists."
 
       - name: Display success message
         run: "CI workflow is running successfully."
-```
