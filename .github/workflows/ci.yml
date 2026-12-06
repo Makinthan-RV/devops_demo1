@@ -16,8 +16,8 @@ jobs:
       
       - name: check HTML files
         run: |
-        test -f index.html || (echo "index.html file is missing!" && exit 1)
-        echo "index.html file exists."
+          test -f index.html || (echo "index.html file is missing!" && exit 1)
+          echo "Success: index.html file exists."
 
       - name: check HTML files
         run: "CI workflow is running successfully."
